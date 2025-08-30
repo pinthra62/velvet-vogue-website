@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to your Velvet Vogue account. Access your wishlist, order history, and personalized recommendations.">
+    <meta name="keywords" content="login, sign in, account, Velvet Vogue, user authentication">
+    <title>Login - Velvet Vogue</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Velvet Vogue</span>
+                    </a>
+                </div>
+                
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Categories <i data-feather="chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="products.html?category=men">Men's Clothing</a></li>
+                                <li><a href="products.html?category=women">Women's Clothing</a></li>
+                                <li><a href="products.html?category=accessories">Accessories</a></li>
+                                <li><a href="products.html?category=formal">Formal Wear</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="products.html" class="nav-link">All Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="Search products...">
+                        <button class="search-btn" aria-label="Search">
+                            <i data-feather="search"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="user-actions">
+                        <a href="wishlist.html" class="action-btn" aria-label="Wishlist">
+                            <i data-feather="heart"></i>
+                            <span class="badge wishlist-count">0</span>
+                        </a>
+                        <a href="cart.html" class="action-btn" aria-label="Shopping Cart">
+                            <i data-feather="shopping-cart"></i>
+                            <span class="badge cart-count">0</span>
+                        </a>
+                        <a href="login.html" class="action-btn active" aria-label="Login">
+                            <i data-feather="user"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Breadcrumbs -->
+        <section class="breadcrumbs">
+            <div class="container">
+                <nav class="breadcrumb-nav">
+                    <a href="index.html">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Login</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section class="login-section">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-header">
+                        <h1>Welcome Back</h1>
+                        <p>Sign in to your Velvet Vogue account to access your wishlist, order history, and personalized recommendations.</p>
+                    </div>
+                    
+                    <!-- Login Form -->
+                    <div class="auth-form-container" id="login-form-container">
+                        <form class="auth-form" id="login-form">
+                            <div class="form-group">
+                                <label for="login-email">Email Address</label>
+                                <input type="email" id="login-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="login-password">Password</label>
+                                <div class="password-input-group">
+                                    <input type="password" id="login-password" name="password" required>
+                                    <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                                        <i data-feather="eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="remember" id="remember">
+                                    <span class="checkmark"></span>
+                                    Remember me
+                                </label>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary auth-submit-btn">
+                                <span class="btn-text">Sign In</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i data-feather="loader" class="spinner"></i>
+                                    Signing In...
+                                </span>
+                            </button>
+                        </form>
+                        
+                        <div class="auth-divider">
+                            <span>or</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button class="btn btn-social btn-google">
+                                <i data-feather="chrome"></i>
+                                Continue with Google
+                            </button>
+                            <button class="btn btn-social btn-facebook">
+                                <i data-feather="facebook"></i>
+                                Continue with Facebook
+                            </button>
+                        </div>
+                        
+                        <div class="auth-switch">
+                            <p>Don't have an account? <a href="#" id="show-register">Sign up</a></p>
+                        </div>
+                    </div>
+                    
+                    <!-- Registration Form -->
+                    <div class="auth-form-container" id="register-form-container" style="display: none;">
+                        <form class="auth-form" id="register-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="register-first-name">First Name</label>
+                                    <input type="text" id="register-first-name" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="register-last-name">Last Name</label>
+                                    <input type="text" id="register-last-name" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-email">Email Address</label>
+                                <input type="email" id="register-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-password">Password</label>
+                                <div class="password-input-group">
+                                    <input type="password" id="register-password" name="password" required>
+                                    <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                                        <i data-feather="eye"></i>
+                                    </button>
+                                </div>
+                                <div class="password-strength" id="password-strength"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-confirm-password">Confirm Password</label>
+                                <div class="password-input-group">
+                                    <input type="password" id="register-confirm-password" name="confirmPassword" required>
+                                    <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                                        <i data-feather="eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="terms" id="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" id="newsletter">
+                                    <span class="checkmark"></span>
+                                    Subscribe to our newsletter for updates and exclusive offers
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary auth-submit-btn">
+                                <span class="btn-text">Create Account</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i data-feather="loader" class="spinner"></i>
+                                    Creating Account...
+                                </span>
+                            </button>
+                        </form>
+                        
+                        <div class="auth-divider">
+                            <span>or</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button class="btn btn-social btn-google">
+                                <i data-feather="chrome"></i>
+                                Continue with Google
+                            </button>
+                            <button class="btn btn-social btn-facebook">
+                                <i data-feather="facebook"></i>
+                                Continue with Facebook
+                            </button>
+                        </div>
+                        
+                        <div class="auth-switch">
+                            <p>Already have an account? <a href="#" id="show-login">Sign in</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section">
+            <div class="container">
+                <h2 class="section-title">Why Create an Account?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-feather="heart"></i>
+                        </div>
+                        <h3>Save Your Favorites</h3>
+                        <p>Create wishlists and save items for later purchase</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-feather="shopping-bag"></i>
+                        </div>
+                        <h3>Order History</h3>
+                        <p>Track your orders and view purchase history</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-feather="truck"></i>
+                        </div>
+                        <h3>Faster Checkout</h3>
+                        <p>Save your shipping and payment information</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-feather="gift"></i>
+                        </div>
+                        <h3>Exclusive Offers</h3>
+                        <p>Get early access to sales and special promotions</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Velvet Vogue</h3>
+                    <p class="footer-description">Expressing identity through style with trendy casualwear and formal wear for young adults.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="returns.html">Returns & Exchanges</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                        <li><a href="care-instructions.html">Care Instructions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i data-feather="map-pin"></i> 123 Fashion Street, Style City, SC 12345</p>
+                        <p><i data-feather="phone"></i> (555) 123-4567</p>
+                        <p><i data-feather="mail"></i> info@velvetvogue.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Velvet Vogue. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
